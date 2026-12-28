@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ee">
+  <title>Little Fridge - Free Cozy Sorting Puzzle Game</title>
+  <meta name="description" content="Play Little Fridge, a free cozy sorting puzzle game. Organize groceries across 18 levels on your phone, tablet, or computer.">
+  <link rel="canonical" href="https://wli241992.github.io/hello-pages/little-fridge/">
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="top"><span class="brand">✳ LITTLE FRIDGE</span><span class="badge">A COZY SORTING GAME · 18 LEVELS</span></header>
+    <section class="intro"><p class="eyebrow">A LITTLE MOMENT OF CALM</p><h1>Let’s tidy the fridge<span>.</span></h1><p>Everything has a place. Find a home for each little thing, one shelf at a time.</p></section>
+    <section class="game" aria-label="Fridge organizing game">
+      <div class="game-head"><div><p class="eyebrow" id="level-label"></p><h2 id="level-title"></h2></div><button class="restart" id="restart" type="button">↻ &nbsp;Restart level</button></div>
+      <div class="challenge-bar"><span id="challenge"></span><span id="score"></span><button id="hint" class="restart" type="button">💡 Hint</button></div><p class="instruction" id="instruction">Pick an item, then tap its matching shelf. Your progress is saved on this device.</p>
+      <div class="workspace"><div class="fridge"><div class="fridge-top"><span>THE FRIDGE</span><span>✦</span></div><div id="shelves" class="shelves"></div><div class="fridge-foot">FRESH & HAPPY <span>❋</span></div></div>
+      <aside class="basket"><div class="basket-head"><div><p class="eyebrow">READY TO SORT</p><h3>Grocery basket</h3></div><span class="basket-icon">♧</span></div><p>Tap an item to pick it up.</p><div id="items" class="items"></div><div class="basket-footer"><span id="progress-text"></span><div class="progress"><div id="progress-bar"></div></div></div></aside></div>
+      <div id="feedback" class="feedback" role="status" aria-live="polite">Take your time. There’s no rush here. ✨</div>
+      <div id="complete" class="complete" hidden><div><span>✦ ALL TIDIED UP</span><h3 id="complete-title">Looking good!</h3><p id="complete-description">Everything is right where it belongs.</p></div><button id="next" type="button">Next level →</button></div>
+    </section><footer>MADE FOR LITTLE BREAKS <span>♡</span> NO TIMER, NO PRESSURE</footer>
+  </main>
+</body>
+</html>
